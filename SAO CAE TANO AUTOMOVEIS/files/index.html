@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>São Caetano Automóveis - Compra, venda e consignação</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="topo">
+        <nav class="navbar">
+            <a href="#hero" class="logo" aria-label="São Caetano Automóveis">
+                <img src="logo.png" alt="São Caetano Automóveis" class="logo-img">
+            </a>
+            <ul class="menu-lista">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#estoque">Estoque</a></li>
+                <li><a href="#avaliacoes">Avaliações</a></li>
+                <li><a href="#contato" class="btn-destaque">Fale conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-container">
+            <div class="hero-conteudo">
+                <p class="placa">
+                    <span class="placa-faixa">BRASIL</span>
+                    <span class="placa-texto">SCA 4221</span>
+                </p>
+                <h1>Seu próximo carro está aqui na São Caetano Automóveis!</h1>
+                <p class="hero-texto">Revendedora de carros usados em São Caetano do Sul. Compramos, vendemos e vendemos o seu carro em consignação.</p>
+                <a href="#estoque" class="btn-primario">Ver o estoque</a>
+            </div>
+        </section>
+
+        <section id="estoque" class="secao secao-vitrine">
+            <div class="cabecalho-estoque">
+                <h2 class="titulo-secao">Estoque</h2>
+
+                <div class="abas">
+                    <button class="aba ativa" data-marca="todos">Todos</button>
+                    <button class="aba" data-marca="bmw">BMW</button>
+                    <button class="aba" data-marca="mini">Mini</button>
+                    <button class="aba" data-marca="dodge">Dodge / Ram</button>
+                    <button class="aba" data-marca="mercedes">Mercedes-Benz</button>
+                    <button class="aba" data-marca="jaguar">Jaguar</button>
+                    <button class="aba" data-marca="porsche">Porsche</button>
+                </div>
+            </div>
+
+            <div class="vitrine-layout">
+                <aside class="lateral-vitrine">
+                    <div class="bloco-lateral">
+                        <span class="selo-lateral">TRADIÇÃO</span>
+                        <h3>65 anos de história</h3>
+                        <p>A loja mais antiga em atividade do Brasil, referência em seminovos selecionados e importados no ABC.</p>
+                    </div>
+                    <div class="bloco-lateral">
+                        <span class="selo-lateral">SEGURANÇA</span>
+                        <h3>100% com laudo cautelar</h3>
+                        <p>Todos os veículos passam por perícia completa e pesquisa de procedência antes de entrar no salão.</p>
+                    </div>
+                    <div class="bloco-lateral">
+                        <span class="selo-lateral">BLINDADOS</span>
+                        <h3>Autorização do Exército</h3>
+                        <p>Comercialização certificada de veículos blindados com documentação e vidros verificados.</p>
+                    </div>
+                </aside>
+
+                <div id="lista-carros" class="cards-container">
+
+                    <article class="card card-detalhado" data-marca="porsche">
+                        <img src="porsche-911-carrera-s.png" alt="Porsche 911 Carrera S prata na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Porsche 911 Carrera S PDK 2017</h3>
+                            <p class="card-sub">3.0 24V H6 Gasolina</p>
+                            <span class="preco">R$ 599.000</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2016/2017</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 39.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Muito bem configurada: prata GT, interior bege Mojave, rodas 20", Sport Chrono, seletor de escape, som Bose, bancos 14 vias, pinças em vermelho e limpador traseiro.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Bancos dianteiros com aquecimento</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Banco traseiro bipartido</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>Todos os veículos possuem laudo cautelar e pesquisa. Consulte financiamento com e sem entrada (crédito sujeito a aprovação). Aceitamos carta de crédito e fazemos troca com troco.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="porsche">
+                        <img src="porsche-cayenne-coupe.png" alt="Porsche Cayenne Coupé cinza na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Porsche Cayenne Coupé 2020</h3>
+                            <p class="card-sub">3.0 V6 Gasolina AWD Tiptronic S</p>
+                            <span class="preco">R$ 479.900</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2020/2020</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 55.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>Revisado em concessionária</li>
+                                    <li>IPVA pago</li>
+                                    <li>Blindado</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Blindagem NIIIA Stark, vidros PG.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Teto panorâmico</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Bancos dianteiros com aquecimento</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Câmera 360</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Tração 4x4</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Carregador por indução</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>Todos os veículos possuem laudo cautelar e pesquisa. Consulte financiamento com e sem entrada (crédito sujeito a aprovação). Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="bmw">
+                        <img src="bmw-z4.jpg" alt="BMW Z4 sDrive30i M Sport azul na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>BMW Z4 sDrive30i M Sport 2020</h3>
+                            <p class="card-sub">2.0 TwinPower Gasolina Steptronic</p>
+                            <span class="preco">R$ 374.900</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2019/2020</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 27.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Revisada, sem detalhes.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Capota marítima</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="dodge">
+                        <img src="dodge-ram-2500-laramie.jpg" alt="Dodge Ram 2500 Laramie 4x4 cinza na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Dodge Ram 2500 Laramie 2020</h3>
+                            <p class="card-sub">6.7 I6 Turbo Diesel 4x4 CD Automático</p>
+                            <span class="preco">R$ 359.900</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2020/2020</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Diesel</li>
+                                <li><strong>Km</strong> 55.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Blindado</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Blindado NIIIA BSS Graphene Full Steel, vidros PG.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Bancos dianteiros com aquecimento</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Protetor de caçamba</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Tração 4x4</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Capota marítima</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="mercedes">
+                        <img src="mercedes-benz-cla-35-amg.jpg" alt="Mercedes-Benz CLA 35 AMG prata na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Mercedes-Benz CLA 35 AMG 2020</h3>
+                            <p class="card-sub">2.0 CGI Gasolina 4MATIC 7G-DCT</p>
+                            <span class="preco">R$ 284.780</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2020/2020</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 64.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Revisado, sem detalhes.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Bancos dianteiros com aquecimento</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Câmera 360</li>
+                                    <li>Teto panorâmico</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Tração 4x4</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Carregador por indução</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="bmw">
+                        <img src="bmw-320i.jpg" alt="BMW 320i M Sport preta na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>BMW 320i M Sport 2024</h3>
+                            <p class="card-sub">2.0 16V Turbo Flex Automático</p>
+                            <span class="preco">R$ 249.800</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2023/2024</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Flex</li>
+                                <li><strong>Km</strong> 32.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>Garantia de fábrica</li>
+                                    <li>Revisado em concessionária</li>
+                                    <li>Único dono</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Único dono, com todas as revisões na concessionária.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Chave presencial</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Controle de tração</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Park Assist</li>
+                                    <li>Carregador por indução</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="bmw">
+                        <img src="bmw-x2.jpg" alt="BMW X2 branco na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>BMW X2 sDrive20i GP 2019</h3>
+                            <p class="card-sub">2.0 16V Turbo ActiveFlex Steptronic</p>
+                            <span class="preco">R$ 164.999</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2019/2019</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Flex</li>
+                                <li><strong>Km</strong> 45.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>Revisado em concessionária</li>
+                                    <li>IPVA pago</li>
+                                    <li>Blindado</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Blindado NIIIA Leandrini, vidros AGP B33.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Câmera 360</li>
+                                    <li>Teto panorâmico</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="mini">
+                        <img src="mini-countryman.jpg" alt="Mini Countryman Cooper S E prata na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Mini Countryman Cooper S E 2022</h3>
+                            <p class="card-sub">1.5 12V TwinPower Turbo Hybrid Top ALL4 Steptronic</p>
+                            <span class="preco">R$ 159.900</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2021/2022</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina e Elétrico</li>
+                                <li><strong>Km</strong> 69.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Revisado, sem detalhes.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Bancos dianteiros com aquecimento</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Câmera 360</li>
+                                    <li>Teto panorâmico</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Tração 4x4</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="mini">
+                        <img src="mini-cooper-s.jpg" alt="Mini Cooper S cinza na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Mini Cooper S 2020</h3>
+                            <p class="card-sub">2.0 16V TwinPower Gasolina 2P Steptronic</p>
+                            <span class="preco">R$ 159.900</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2019/2020</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 69.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Blindado</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Blindado NIIIA Impacto, vidros AGP B33.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Câmera 360</li>
+                                    <li>Teto panorâmico</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Carregador por indução</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="jaguar">
+                        <img src="jaguar-f-pace.jpg" alt="Jaguar F-Pace Prestige AWD azul na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Jaguar F-Pace Prestige AWD 2018</h3>
+                            <p class="card-sub">2.0 16V Ingenium Gasolina Automático</p>
+                            <span class="preco">R$ 159.900</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2017/2018</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 69.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Insulfilm</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Apple CarPlay</li>
+                                    <li>Android Auto</li>
+                                    <li>Chave presencial</li>
+                                    <li>Teto panorâmico</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Tração 4x4</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Auto Hold</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Carregador por indução</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="mercedes">
+                        <img src="mercedes-benz-clk-430.jpg" alt="Mercedes-Benz CLK 430 Elegance V8 preta na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Mercedes-Benz CLK 430 Elegance V8 1999</h3>
+                            <p class="card-sub">4.3 V8 Gasolina Automático</p>
+                            <span class="preco">R$ 124.990</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 1998/1999</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 80.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Extremamente nova, veículo para coleção de pessoas exigentes! Tudo funcionando, muito novo, totalmente revisado de mecânica! Nenhum vazamento, problema elétrico, suspensão sem barulhos ou folgas.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="card card-detalhado" data-marca="dodge">
+                        <img src="dodge-journey-rt.jpg" alt="Dodge Journey RT V6 cinza na loja São Caetano Automóveis">
+                        <div class="card-corpo">
+                            <h3>Dodge Journey RT V6 2015</h3>
+                            <p class="card-sub">3.6 V6 Gasolina Automático</p>
+                            <span class="preco">R$ 74.990</span>
+
+                            <ul class="ficha">
+                                <li><strong>Ano</strong> 2015/2015</li>
+                                <li><strong>Câmbio</strong> Automático</li>
+                                <li><strong>Combustível</strong> Gasolina</li>
+                                <li><strong>Km</strong> 68.000</li>
+                            </ul>
+
+                            <details class="detalhes">
+                                <summary>Ver todos os detalhes</summary>
+
+                                <h4>Características</h4>
+                                <ul class="lista-simples">
+                                    <li>IPVA pago</li>
+                                    <li>Blindado</li>
+                                    <li>Manual do proprietário</li>
+                                    <li>Chave reserva</li>
+                                    <li>Licenciado</li>
+                                    <li>7 lugares</li>
+                                </ul>
+
+                                <h4>Informações do veículo</h4>
+                                <p>Blindada NIIIA com vidros TSC.</p>
+
+                                <h4>Opcionais</h4>
+                                <ul class="lista-opcionais">
+                                    <li>Ar quente</li>
+                                    <li>Ar condicionado</li>
+                                    <li>Bancos de couro</li>
+                                    <li>GPS</li>
+                                    <li>Retrovisores elétricos</li>
+                                    <li>Teto solar</li>
+                                    <li>Vidros elétricos</li>
+                                    <li>Alarme</li>
+                                    <li>Desembaçador traseiro</li>
+                                    <li>Farol de neblina</li>
+                                    <li>Freios ABS</li>
+                                    <li>Rodas de liga leve</li>
+                                    <li>Travas elétricas</li>
+                                    <li>Limpador traseiro</li>
+                                    <li>Direção hidráulica</li>
+                                    <li>Direção elétrica</li>
+                                    <li>Ar condicionado digital</li>
+                                    <li>Multimídia</li>
+                                    <li>Porta-copos</li>
+                                    <li>Controle de som no volante</li>
+                                    <li>Vidros elétricos traseiros</li>
+                                    <li>Farol de LED</li>
+                                    <li>Chave presencial</li>
+                                    <li>Câmera 360</li>
+                                    <li>Teto panorâmico</li>
+                                    <li>Alerta de ponto cego</li>
+                                    <li>Ar condicionado dual zone</li>
+                                    <li>Banco do motorista com ajuste de altura</li>
+                                    <li>Bancos elétricos</li>
+                                    <li>Computador de bordo</li>
+                                    <li>Piloto automático</li>
+                                    <li>Sensor de chuva</li>
+                                    <li>Sensor de estacionamento</li>
+                                    <li>Volante com regulagem de altura</li>
+                                    <li>Airbag de cortina</li>
+                                    <li>Airbags laterais</li>
+                                    <li>Airbag do motorista</li>
+                                    <li>Airbag do passageiro</li>
+                                    <li>Controle de estabilidade</li>
+                                    <li>Controle de velocidade</li>
+                                    <li>Encosto de cabeça traseiro</li>
+                                    <li>Faróis de xenon</li>
+                                    <li>Controle de tração</li>
+                                    <li>Para-choques na cor do veículo</li>
+                                    <li>Bluetooth</li>
+                                    <li>CD player</li>
+                                    <li>CD player com MP3</li>
+                                    <li>DVD player</li>
+                                    <li>Entrada USB</li>
+                                    <li>Retrovisor fotocrômico</li>
+                                    <li>Acendimento automático dos faróis</li>
+                                    <li>Farol de milha</li>
+                                    <li>Câmera de ré</li>
+                                    <li>Luz de condução diurna (DRL)</li>
+                                    <li>ISOFIX</li>
+                                    <li>Start Stop</li>
+                                    <li>Assistente de permanência em faixa</li>
+                                    <li>Assistente de partida em rampa</li>
+                                    <li>Controle de descida (HDC)</li>
+                                    <li>Freio de mão elétrico</li>
+                                    <li>Limitador de velocidade</li>
+                                    <li>Park Assist</li>
+                                    <li>Carregador por indução</li>
+                                    <li>Banco traseiro bipartido</li>
+                                    <li>Banco do motorista com ajuste elétrico</li>
+                                    <li>Porta-malas elétrico</li>
+                                </ul>
+
+                                <h4>Condições da loja</h4>
+                                <p>SÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos. Todos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança. Consulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado. Aceitamos carta de crédito e fazemos troca com troco. Temos autorização do Exército para comercialização de veículos blindados. A São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação. Crédito sujeito a aprovação.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                </div>
+
+                <aside class="lateral-vitrine">
+                    <div class="bloco-lateral bloco-destaque-lateral">
+                        <span class="selo-lateral">FINANCIAMENTO</span>
+                        <h3>Com e sem entrada</h3>
+                        <p>Correspondente bancário das principais financeiras, aprovação rápida e aceitamos carta de crédito.</p>
+                        <a href="tel:+551142214000" class="btn-lateral">Simular agora</a>
+                    </div>
+                    <div class="bloco-lateral">
+                        <span class="selo-lateral">NEGOCIAÇÃO</span>
+                        <h3>Troca com troco</h3>
+                        <p>Avaliamos o seu usado na hora e também vendemos o seu carro em consignação com segurança.</p>
+                    </div>
+                    <div class="bloco-lateral">
+                        <span class="selo-lateral">VISITE A LOJA</span>
+                        <h3>Av. Goiás, 981</h3>
+                        <p>Santo Antônio, São Caetano do Sul. Aberto hoje até as 20:00.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="avaliacoes" class="secao">
+            <h2 class="titulo-secao">O que dizem os clientes</h2>
+            <p class="nota"><strong>4,3</strong> de 5 · 308 avaliações no Google</p>
+            <div class="cards-container">
+                <blockquote class="depoimento">Loja top, bons carros, atendimento bom e variedade.</blockquote>
+                <blockquote class="depoimento">Foi minha primeira compra e com certeza virei cliente. Recomendo demais!</blockquote>
+                <blockquote class="depoimento">Ótimos veículos e ótimo atendimento.</blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="rodape-grade">
+            <div>
+                <h3>Endereço</h3>
+                <p>Av. Goiás, 981 - Santo Antônio<br>São Caetano do Sul - SP, 09521-310</p>
+            </div>
+            <div>
+                <h3>Horário</h3>
+                <p>Aberto hoje até as 20:00</p>
+            </div>
+            <div>
+                <h3>Contato</h3>
+                <p><a href="tel:+551142214000">(11) 4221-4000</a><br>
+                <a href="http://www.saocaetanoautomoveis.com.br/">saocaetanoautomoveis.com.br</a></p>
+            </div>
+        </div>
+        <p class="subtexto">&copy; 2026 São Caetano Automóveis</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
